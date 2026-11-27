@@ -158,3 +158,14 @@ With the server and worker running, you can trigger a pipeline run programmatica
    
    ```
    <img width="1916" height="1005" alt="image" src="https://github.com/user-attachments/assets/4baf7dc7-5c1e-4cd6-80f6-31df8bcde2d8" />
+
+   ## Built-in REST API Endpoints (Sub-Objective 2)
+
+The Prefect 3 server exposes built-in REST APIs at `http://127.0.0.1:4200/api` and interactive Swagger documentation at `http://127.0.0.1:4200/docs`.
+
+| # | Application Detail | HTTP Method & Endpoint | Expected Status | Key Details Returned |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | **Server Health** | `GET /api/health` | `200 OK` | Confirms the Prefect API server is live (`true`). |
+| **2** | **Flows** | `POST /api/flows/filter` | `200 OK` | Flow `id`, `name` (`telco-churn-pipeline`), `created` timestamp. |
+| **3** | **Deployments** | `POST /api/deployments/filter` | `200 OK` | Deployment `id`, `name` (`telco-churn-2min-deployment`), `status` (`READY`), 120s `schedule`, `work_pool_name`. |
+| **4** | **Flow Runs** | `POST /api/flow_runs/filter` | `200 OK` | Recent run `name`, `state_type` (`COMPLETED`), `start_time`, `end_time`, `total_run_time`. |
