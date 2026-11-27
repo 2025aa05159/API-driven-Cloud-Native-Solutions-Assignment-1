@@ -157,3 +157,4 @@ With the server and worker running, you can trigger a pipeline run programmatica
      -d '{"name": "api-triggered-run"}'
    
    ```
+   <img width="1916" height="1005" alt="image" src="https://github.com/user-attachments/assets/4baf7dc7-5c1e-4cd6-80f6-31df8bcde2d8" />
