@@ -1,0 +1,24 @@
+name: aimlczg549-assignment-1
+prefect-version: 3.9.5
+
+pull:
+  - prefect.deployments.steps.set_working_directory:
+      directory: C:/Personel/a1
+
+deployments:
+  - name: telco-churn-2min-deployment
+    version: "1.0"
+    tags:
+      - assignment-1
+      - dataops
+      - telco-churn
+    description: "Automated Preprocessing & EDA pipeline running every 2 minutes"
+    entrypoint: flows/main_pipeline.py:main_pipeline
+    parameters:
+      filepath: "data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+    work_pool:
+      name: assignment-local-pool
+      work_queue_name: default
+    schedules:
+      - interval: 120
+        active: true
