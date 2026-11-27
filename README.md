@@ -158,6 +158,14 @@ With the server and worker running, you can trigger a pipeline run programmatica
    
    ```
    <img width="1916" height="1005" alt="image" src="https://github.com/user-attachments/assets/4baf7dc7-5c1e-4cd6-80f6-31df8bcde2d8" />
+   <img width="1919" height="993" alt="image" src="https://github.com/user-attachments/assets/011aefd4-09a6-45b6-a7bf-4a8871ad14c4" />
+   <img width="1919" height="985" alt="image" src="https://github.com/user-attachments/assets/a756f891-db05-428d-92f2-f2ec829c5ed4" />
+   <img width="1919" height="995" alt="image" src="https://github.com/user-attachments/assets/e576a208-06ea-4a24-a046-266108f301dc" />
+   <img width="1919" height="999" alt="image" src="https://github.com/user-attachments/assets/20390ddf-54b7-43a0-a075-1d7f9bbb9549" />
+
+
+
+
 
    ## Built-in REST API Endpoints (Sub-Objective 2)
 
